@@ -28,6 +28,3 @@ ideal for battery operated mobile devices with very strict cost and space constr
 
 ### Links
 * [Data sheet GY-NEO6MV2](https://www.openimpulse.com/blog/wp-content/uploads/wpsc/downloadables/GY-NEO6MV2-GPS-Module-Datasheet.pdf)
-* [Tutorial SIM800L](http://www.ayomaonline.com/programming/quickstart-sim800-sim800l-with-arduino/)
-* [Tutorial en Ingles SIM800L](http://cetroniconline.blogspot.mx/2015/08/tutorial-arduino-v-modulo-lonet-gsmgprs.html)
-* [Otra opción de programación Tkinter](https://docs.python.org/2/library/tkinter.html)
