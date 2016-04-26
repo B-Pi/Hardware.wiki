@@ -6,10 +6,11 @@ GSM is an international standard for mobile telephones. It is an acronym that st
 
 GPRS is a packet switching technology that stands for General Packet Radio Service. It can provide idealized data rates between 56-114 kbit per second. A number of technologies such as SMS rely on GPRS to function. 
 
-SIM cards
+#SIM cards
 The SIM represents a contract with a communications provider. The communications provider selling you the SIM has to either provide GSM coverage where you are, or have a roaming agreement with a company providing GSM coverage in your location.
 
-
+# Why is important for B-Pi?
+To order the predefined messages to your contacts, there is needed a module GSM, with this device they were ordering themselves the information of your location (Information obtained by the module GPS), and the message that has been programmed. 
 
 # SIM800 
 SIM800 is one of the most commonly used GSM module among hobbyists and Arduino community. The hield allows an Arduino board to connect to make/receive voice calls and send/receive SMS messages. 
