@@ -19,11 +19,11 @@ SIM800 is one of the most commonly used GSM module among hobbyists and Arduino c
 ## Specifications
 * Chip: SIM800L
 * Voltage: 3.7-4.2V
-Support networks: Global quad-band network
-*Module size: 2.5cmx2.3cm
-*TTL serial port for serial port, you can link directly to the microcontroller. No need MAX232
-*Power module automatically boot, homing network
-Onboard signal lights all the way . It flashes slowly when there is a signal, it flashes quickly when there is  no signal
+* Support networks: Global quad-band network
+* Module size: 2.5cmx2.3cm
+* TTL serial port for serial port, you can link directly to the microcontroller. No need MAX232
+* Power module automatically boot, homing network
+* Onboard signal lights all the way . It flashes slowly when there is a signal, it flashes quickly when there is  no signal
 
 * [Tutorial SIM800L](http://www.ayomaonline.com/programming/quickstart-sim800-sim800l-with-arduino/)
 * [Tutorial en Ingles SIM800L](http://cetroniconline.blogspot.mx/2015/08/tutorial-arduino-v-modulo-lonet-gsmgprs.html)
