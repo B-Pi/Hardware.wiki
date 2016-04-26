@@ -15,6 +15,7 @@ To order the predefined messages to your contacts, there is needed a module GSM,
 # SIM800 
 SIM800 is one of the most commonly used GSM module among hobbyists and Arduino community. The hield allows an Arduino board to connect to make/receive voice calls and send/receive SMS messages. 
 
+![GSM](http://www.vcc2gnd.com/pic/SIM800L-Module_PinOut_Connection-Wiring-Diagram.png)
 ## Specifications
 * Chip: SIM800L
 * Voltage: 3.7-4.2V
