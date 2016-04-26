@@ -26,19 +26,6 @@ ideal for battery operated mobile devices with very strict cost and space constr
 * Mounting Hole Diameter: 3 mm
 * Default Baud Rate: 9600 bps
 
-# SIM800 
-SIM800 is one of the most commonly used GSM module among hobbyists and Arduino community. The hield allows an Arduino board to connect to make/receive voice calls and send/receive SMS messages. 
-
-### Specifications
-* Chip: SIM800L
-* Voltage: 3.7-4.2V
-Support networks: Global quad-band network
-*Module size: 2.5cmx2.3cm
-*TTL serial port for serial port, you can link directly to the microcontroller. No need MAX232
-*Power module automatically boot, homing network
-Onboard signal lights all the way . It flashes slowly when there is a signal, it flashes quickly when there is  no signal
-
-
 ### Links
 * [Data sheet GY-NEO6MV2](https://www.openimpulse.com/blog/wp-content/uploads/wpsc/downloadables/GY-NEO6MV2-GPS-Module-Datasheet.pdf)
 * [Tutorial SIM800L](http://www.ayomaonline.com/programming/quickstart-sim800-sim800l-with-arduino/)
