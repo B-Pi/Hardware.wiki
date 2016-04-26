@@ -9,6 +9,8 @@ GPRS is a packet switching technology that stands for General Packet Radio Servi
 SIM cards
 The SIM represents a contract with a communications provider. The communications provider selling you the SIM has to either provide GSM coverage where you are, or have a roaming agreement with a company providing GSM coverage in your location.
 
+
+
 # SIM800 
 SIM800 is one of the most commonly used GSM module among hobbyists and Arduino community. The hield allows an Arduino board to connect to make/receive voice calls and send/receive SMS messages. 
 
@@ -20,3 +22,6 @@ Support networks: Global quad-band network
 *TTL serial port for serial port, you can link directly to the microcontroller. No need MAX232
 *Power module automatically boot, homing network
 Onboard signal lights all the way . It flashes slowly when there is a signal, it flashes quickly when there is  no signal
+
+* [Tutorial SIM800L](http://www.ayomaonline.com/programming/quickstart-sim800-sim800l-with-arduino/)
+* [Tutorial en Ingles SIM800L](http://cetroniconline.blogspot.mx/2015/08/tutorial-arduino-v-modulo-lonet-gsmgprs.html)
